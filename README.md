@@ -2,6 +2,12 @@
 
 An end-to-end anomaly detection system comparing three approaches — Statistical (Z-Score), Isolation Forest, and a PyTorch Autoencoder — on real industrial sensor telemetry data, with an interactive Plotly Dash monitoring dashboard.
 
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange)
+![Plotly Dash](https://img.shields.io/badge/Plotly-Dash%20Dashboard-green)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
+
 ---
 
 ## Project Overview
